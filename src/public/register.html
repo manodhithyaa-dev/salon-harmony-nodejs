@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Register</title>
+  <!-- load module script from public folder -->
+  <script type="module" src="/public/js/register-page.js" defer></script>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+  <h2>Register</h2>
+
+  <form id="registerForm">
+    <label>Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label>Phone:</label><br>
+    <input type="text" id="phone" name="phone" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <br>
+  <a href="/auth/login">Go to Login</a>
+</body>
+</html>
